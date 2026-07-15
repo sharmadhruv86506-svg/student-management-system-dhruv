@@ -1,0 +1,34 @@
+class Student:
+
+    def __init__(self, roll_no, name, marks):
+        self.roll_no = roll_no
+        self.name = name
+        self.marks = marks
+
+    @staticmethod
+    def calculate_grade(marks):
+
+        if marks >= 90:
+            return "A+"
+
+        elif marks >= 80:
+            return "A"
+
+        elif marks >= 70:
+            return "B"
+
+        elif marks >= 60:
+            return "C"
+
+        elif marks >= 40:
+            return "D"
+
+        else:
+            return "Fail"
+
+    def display(self):
+        print("-----------------------------")
+        print("Roll No :", self.roll_no)
+        print("Name    :", self.name)
+        print("Marks   :", self.marks)
+        print("Grade   :", Student.calculate_grade(self.marks))
